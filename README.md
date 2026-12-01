@@ -47,16 +47,40 @@ M. Ali. *ResearchGate*, 2026.
 
 ### Selected work
 
-| Project | Notes |
-| :--- | :--- |
-| [GS_Web_App (GreenSnap AI)](https://github.com/Muhammad5Ali/GS_Web_App) | Geo-verified waste reporting and field verification system built with YOLOv11, MobileNetV3-Large, React Native, and Node.js. |
-| [Hidayah-AI](https://github.com/MohammadAli-14/Hidayah-AI) | Multilingual RAG assistant over Islamic texts using FAISS and web search. |
-| [Talent-Quotient-V-2](https://github.com/MohammadAli-14/Talent-Quotient-V-2) | Full-stack coding interview platform built with JavaScript. |
-| [Email-Spam-Classification-V2](https://github.com/MohammadAli-14/Email-Spam-Classification-V2) | Ensemble spam classifier served with FastAPI and Streamlit. |
+| Project | Links | Notes |
+| :--- | :--- | :--- |
+| **[GS_Web_App](https://github.com/Muhammad5Ali/GS_Web_App)**<br>*(GreenSnap AI)* | [![Stars](https://img.shields.io/github/stars/Muhammad5Ali/GS_Web_App?style=flat&labelColor=1B1F23&color=24292F)](https://github.com/Muhammad5Ali/GS_Web_App)<br>[![Paper](https://img.shields.io/badge/Paper-SoftwareX-24292F?style=flat&labelColor=1B1F23)](https://doi.org/10.1016/j.softx.2026.102964) | Geo-verified waste reporting and field verification system built with YOLOv11, MobileNetV3-Large, React Native, and Node.js. |
+| **[Hidayah-AI](https://github.com/MohammadAli-14/Hidayah-AI)** | [![Stars](https://img.shields.io/github/stars/MohammadAli-14/Hidayah-AI?style=flat&labelColor=1B1F23&color=24292F)](https://github.com/MohammadAli-14/Hidayah-AI) | Multilingual RAG assistant over Islamic texts using FAISS and Tavily web search. |
+| **[Talent-Quotient-V-2](https://github.com/MohammadAli-14/Talent-Quotient-V-2)** | [![Stars](https://img.shields.io/github/stars/MohammadAli-14/Talent-Quotient-V-2?style=flat&labelColor=1B1F23&color=24292F)](https://github.com/MohammadAli-14/Talent-Quotient-V-2) | Full-stack coding interview platform built with JavaScript. |
+| **[Email-Spam-Classification-V2](https://github.com/MohammadAli-14/Email-Spam-Classification-V2)** | [![Stars](https://img.shields.io/github/stars/MohammadAli-14/Email-Spam-Classification-V2?style=flat&labelColor=1B1F23&color=24292F)](https://github.com/MohammadAli-14/Email-Spam-Classification-V2)<br>[![Live App](https://img.shields.io/badge/Demo-Streamlit-24292F?style=flat&labelColor=1B1F23&logo=streamlit&logoColor=FF4B4B)](https://email-spam-classification-version2.streamlit.app/) | Ensemble spam classifier (97.12% accuracy) served with FastAPI and Streamlit. |
+
+<details>
+<summary>System overview: GreenSnap AI verification pipeline</summary>
+
+```mermaid
+flowchart LR
+  A[Field Capture] --> B[YOLOv11 + MobileNetV3]
+  B --> C[10m Haversine Geofence]
+  C --> D[Node.js API + MongoDB]
+  D --> E[Geo-Verified Record]
+```
+
+</details>
 
 ### Tools
 
-Python, PyTorch, Scikit-learn, Django, FastAPI, FAISS, React, React Native, PostgreSQL, Docker, Microsoft Azure.
+<p>
+  <img src="https://img.shields.io/badge/Python-24292F?style=flat&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-24292F?style=flat&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Scikit--learn-24292F?style=flat&logo=scikitlearn&logoColor=F7931E" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Django-24292F?style=flat&logo=django&logoColor=44B78B" alt="Django" />
+  <img src="https://img.shields.io/badge/FastAPI-24292F?style=flat&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/FAISS-24292F?style=flat" alt="FAISS" />
+  <img src="https://img.shields.io/badge/React%20%2F%20React%20Native-24292F?style=flat&logo=react&logoColor=61DAFB" alt="React and React Native" />
+  <img src="https://img.shields.io/badge/PostgreSQL-24292F?style=flat&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-24292F?style=flat&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-24292F?style=flat" alt="Microsoft Azure" />
+</p>
 
 <details>
 <summary>Education and certifications</summary>
@@ -67,4 +91,4 @@ Python, PyTorch, Scikit-learn, Django, FastAPI, FAISS, React, React Native, Post
 
 </details>
 
-If you have questions about any project or want to discuss research collaboration, feel free to open an issue or connect on LinkedIn.
+For questions about any project or research collaboration, open an issue in the relevant repository or reach out on [LinkedIn](https://www.linkedin.com/in/mohammedali-dev/) or via [mohammedali.dev](https://mohammedali.dev).
