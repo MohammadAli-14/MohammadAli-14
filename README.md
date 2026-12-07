@@ -1,4 +1,4 @@
-I am a software developer and computer science graduate in Rawalpindi, Pakistan. My work focuses on backend engineering and applied machine learning, mostly computer vision pipelines and retrieval-augmented generation (RAG) tools..
+I am a software developer and computer science graduate in Rawalpindi, Pakistan. My work focuses on backend engineering and applied machine learning, mostly computer vision pipelines and retrieval-augmented generation (RAG) tools.
 
 <p>
   <a href="https://mohammedali.dev"><img src="https://custom-icon-badges.demolab.com/badge/Website-24292F?style=flat&logo=globe&logoColor=white" alt="Website" /></a>
